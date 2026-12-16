@@ -10618,6 +10618,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -10626,7 +10631,7 @@
   },
   "jinhui66/ICH-HPINet": {
     "stars": 0,
-    "clones": 113,
+    "clones": 115,
     "views": 159,
     "history": {
       "2025-11-27": {
@@ -12513,15 +12518,20 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 2,
+        "views": 0
       }
     },
     "last_stars": 0,
-    "last_clones": 8,
+    "last_clones": 10,
     "last_views": 2
   },
   "ImYangC7/LungNoduleAgent": {
     "stars": 45,
-    "clones": 474,
+    "clones": 483,
     "views": 2252,
     "history": {
       "2025-11-27": {
@@ -14408,11 +14418,16 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 9,
+        "views": 0
       }
     },
     "last_stars": 43,
-    "last_clones": 111,
-    "last_views": 42
+    "last_clones": 120,
+    "last_views": 41
   },
   "Lin-Jiong-HDU/GraphRAGindex": {
     "stars": 0,
@@ -16303,6 +16318,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -16311,8 +16331,8 @@
   },
   "ImYangC7/Intelligent-AI-Question-and-Test-Generation-System": {
     "stars": 4,
-    "clones": 103,
-    "views": 22,
+    "clones": 104,
+    "views": 23,
     "history": {
       "2025-11-27": {
         "stars": 4,
@@ -18198,11 +18218,16 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 1,
+        "views": 1
       }
     },
     "last_stars": 4,
-    "last_clones": 6,
-    "last_views": 0
+    "last_clones": 7,
+    "last_views": 1
   },
   "didiforgithub/AutoEnv": {
     "stars": 0,
@@ -20090,6 +20115,11 @@
         "views": 0
       },
       "2026-12-15": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
+      },
+      "2026-12-16": {
         "stars": 0,
         "clones": 0,
         "views": 0
@@ -21988,6 +22018,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -23880,6 +23915,11 @@
         "views": 0
       },
       "2026-12-15": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
+      },
+      "2026-12-16": {
         "stars": 0,
         "clones": 0,
         "views": 0
@@ -26510,6 +26550,11 @@
         "views": 0
       },
       "2026-12-15": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
+      },
+      "2026-12-16": {
         "stars": 0,
         "clones": 0,
         "views": 0
@@ -29298,6 +29343,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -29306,8 +29356,8 @@
   },
   "ImYangC7/Repo-recorder": {
     "stars": 0,
-    "clones": 1451,
-    "views": 182,
+    "clones": 1455,
+    "views": 183,
     "history": {
       "2025-11-27": {
         "stars": 0,
@@ -31193,11 +31243,16 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 4,
+        "views": 1
       }
     },
     "last_stars": 0,
-    "last_clones": 131,
-    "last_views": 3
+    "last_clones": 135,
+    "last_views": 4
   },
   "Lin-Jiong-HDU/fairllm": {
     "stars": 0,
@@ -33088,6 +33143,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -34106,8 +34166,8 @@
   },
   "FoundationAgents/VR-Bench": {
     "stars": 70,
-    "clones": 1014,
-    "views": 2233,
+    "clones": 1023,
+    "views": 2235,
     "history": {
       "2025-12-04": {
         "stars": 37,
@@ -35958,11 +36018,16 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 9,
+        "views": 2
       }
     },
     "last_stars": 68,
-    "last_clones": 147,
-    "last_views": 17
+    "last_clones": 156,
+    "last_views": 19
   },
   "didiforgithub/GraphRag": {
     "stars": 0,
@@ -37818,6 +37883,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -39668,11 +39738,16 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 1,
-    "last_clones": 9,
-    "last_views": 2
+    "last_clones": 8,
+    "last_views": 1
   },
   "Wu-beining/Multi-Engine-GEO": {
     "stars": 0,
@@ -41708,6 +41783,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 1,
@@ -43003,6 +43083,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 1,
@@ -44253,6 +44338,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -45448,11 +45538,16 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 38,
-    "last_clones": 98,
-    "last_views": 39
+    "last_clones": 96,
+    "last_views": 37
   },
   "ImYangC7/VR_bench_test": {
     "stars": 0,
@@ -46558,6 +46653,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -47618,6 +47718,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 2,
@@ -48673,6 +48778,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 1,
@@ -49688,6 +49798,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -50685,6 +50800,11 @@
         "views": 0
       },
       "2026-12-15": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
+      },
+      "2026-12-16": {
         "stars": 0,
         "clones": 0,
         "views": 0
@@ -51768,6 +51888,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -52753,6 +52878,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 3,
@@ -53733,6 +53863,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -54698,6 +54833,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -55611,8 +55751,8 @@
   },
   "xlyu0106/Awesome-Latent-Space": {
     "stars": 1004,
-    "clones": 344,
-    "views": 1112,
+    "clones": 345,
+    "views": 1123,
     "history": {
       "2026-06-25": {
         "stars": 922,
@@ -56473,11 +56613,16 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 1,
+        "views": 11
       }
     },
     "last_stars": 996,
-    "last_clones": 95,
-    "last_views": 62
+    "last_clones": 96,
+    "last_views": 73
   },
   "souvenir20/app2appbench": {
     "stars": 2,
@@ -57313,6 +57458,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 2,
@@ -58143,6 +58293,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -58963,6 +59118,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -59760,6 +59920,11 @@
         "views": 0
       },
       "2026-12-15": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
+      },
+      "2026-12-16": {
         "stars": 0,
         "clones": 0,
         "views": 0
@@ -61213,6 +61378,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -61945,6 +62115,11 @@
         "views": 0
       },
       "2026-12-15": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
+      },
+      "2026-12-16": {
         "stars": 0,
         "clones": 0,
         "views": 0
@@ -62683,6 +62858,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -63408,6 +63588,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -64098,6 +64283,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -64778,6 +64968,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 7,
@@ -65423,6 +65618,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 1,
@@ -66053,6 +66253,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -66668,6 +66873,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 1,
@@ -67258,6 +67468,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -67843,6 +68058,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -67851,7 +68071,7 @@
   },
   "bingreeky/iCoder": {
     "stars": 26,
-    "clones": 193,
+    "clones": 196,
     "views": 801,
     "history": {
       "2026-08-23": {
@@ -68418,11 +68638,16 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 3,
+        "views": 0
       }
     },
     "last_stars": 26,
-    "last_clones": 43,
-    "last_views": 19
+    "last_clones": 46,
+    "last_views": 18
   },
   "ImYangC7/kernelfactory": {
     "stars": 1,
@@ -68988,6 +69213,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 1,
@@ -69453,6 +69683,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -69913,10 +70148,15 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
-    "last_clones": 5,
+    "last_clones": 3,
     "last_views": 0
   },
   "Lin-Jiong-HDU/stg": {
@@ -70365,6 +70605,11 @@
         "views": 0
       },
       "2026-12-15": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
+      },
+      "2026-12-16": {
         "stars": 0,
         "clones": 0,
         "views": 0
@@ -70823,6 +71068,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -71273,6 +71523,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -71708,6 +71963,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -72133,6 +72393,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -72538,6 +72803,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -72547,7 +72817,7 @@
   "ImYangC7/AutoGUIWorld": {
     "stars": 13,
     "clones": 183,
-    "views": 282,
+    "views": 283,
     "history": {
       "2026-09-30": {
         "stars": 0,
@@ -72928,11 +73198,16 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 1
       }
     },
     "last_stars": 12,
     "last_clones": 15,
-    "last_views": 11
+    "last_views": 12
   },
   "Evanwu1125/autoappworld_rl": {
     "stars": 1,
@@ -73258,6 +73533,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 1,
@@ -73267,7 +73547,7 @@
   "renqibing/industrial-last-exam": {
     "stars": 1,
     "clones": 241,
-    "views": 13,
+    "views": 14,
     "history": {
       "2026-10-22": {
         "stars": 1,
@@ -73538,11 +73818,16 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 1
       }
     },
     "last_stars": 1,
     "last_clones": 3,
-    "last_views": 1
+    "last_views": 2
   },
   "ImYangC7/hdu-is-lab1": {
     "stars": 0,
@@ -73788,10 +74073,15 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
-    "last_clones": 18,
+    "last_clones": 16,
     "last_views": 0
   },
   "didiforgithub/prana-lab-h200-kernelopt-pipeline": {
@@ -74020,6 +74310,11 @@
         "views": 0
       },
       "2026-12-15": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
+      },
+      "2026-12-16": {
         "stars": 0,
         "clones": 0,
         "views": 0
@@ -74253,6 +74548,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -74261,8 +74561,8 @@
   },
   "suyoumo/3DGameAgentBench_Run": {
     "stars": 3,
-    "clones": 21,
-    "views": 87,
+    "clones": 23,
+    "views": 113,
     "history": {
       "2026-11-07": {
         "stars": 2,
@@ -74453,11 +74753,16 @@
         "stars": 1,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 2,
+        "views": 26
       }
     },
     "last_stars": 3,
-    "last_clones": 7,
-    "last_views": 51
+    "last_clones": 9,
+    "last_views": 77
   },
   "Evanwu1125/aaw-cvpr": {
     "stars": 1,
@@ -74623,6 +74928,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 1,
@@ -74783,6 +75093,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 2,
@@ -74863,6 +75178,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -74871,17 +75191,22 @@
   },
   "NoetixAI/awesome-org-agi": {
     "stars": 6,
-    "clones": 14,
-    "views": 11,
+    "clones": 33,
+    "views": 32,
     "history": {
       "2026-12-15": {
         "stars": 6,
         "clones": 14,
         "views": 11
+      },
+      "2026-12-16": {
+        "stars": 0,
+        "clones": 19,
+        "views": 21
       }
     },
     "last_stars": 6,
-    "last_clones": 14,
-    "last_views": 11
+    "last_clones": 33,
+    "last_views": 32
   }
 }
